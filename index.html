@@ -174,7 +174,11 @@
   .q-icon svg{display:block;width:100%;height:auto}
   .q-sprout{width:clamp(90px,14vh,130px)}
   .q-sec:not([data-season="0"]) #sq-0 .q-icon, .q-sec:not([data-season="1"]) #sq-1 .q-icon, .q-sec:not([data-season="2"]) #sq-2 .q-icon, .q-sec:not([data-season="3"]) #sq-3 .q-icon{opacity:.6}
-  .q-top{position:relative;z-index:3;padding-top:48px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px}
+  .q-top{position:relative;z-index:3;padding-top:32px;display:flex;justify-content:flex-end}
+  .seasons-intro{background:#16252F;color:var(--white);padding:72px 0 64px}
+  .seasons-intro h2{margin:0 0 14px;color:var(--white);font-size:clamp(34px,4vw,54px)}
+  .seasons-intro h2 em{color:#A8C5D4}
+  .seasons-intro p{margin:0;max-width:640px;font-size:20px;line-height:1.6;color:#C9D8E0}
   .q-top h2{margin:0;color:var(--white);font-size:clamp(28px,3.4vw,44px)} .q-top h2 em{color:var(--sc);transition:color .8s}
   .q-pace{order:3;flex-basis:100%;margin:0;max-width:52ch;color:var(--mist);font-size:clamp(16px,1.4vw,19px);line-height:1.5}
   .q-count{margin:0;font-family:var(--label);font-weight:600;font-size:15px;letter-spacing:.24em;text-transform:uppercase;color:var(--mist)}
@@ -575,6 +579,14 @@
     </div>
   </section>
 
+  <!-- Four seasons intro (its own section, above the wheel) -->
+  <section class="seasons-intro">
+    <div class="wrap reveal">
+      <h2>Four seasons. <em>One faithful God.</em></h2>
+      <p>Each season moves at its own pace. When the seasons change, God deals with us in different ways.</p>
+    </div>
+  </section>
+
   <!-- 3. The four seasons: one full-screen quarter of a big wheel; Next/Back turns the wheel around a center below the screen.
        All four texts stay in the page for search engines and screen readers. -->
   <section id="seasons" class="q-sec" data-season="0" aria-roledescription="carousel" aria-label="The four seasons">
@@ -618,8 +630,6 @@
         </article>
     </div>
     <div class="q-top wrap">
-      <h2>Four seasons. <em>One faithful God.</em></h2>
-      <p class="q-pace">Each season moves at its own pace. When the seasons change, God deals with us in different ways.</p>
       <p class="q-count" aria-live="polite"><span class="q-cur">Spring</span> · 1 of 4</p>
     </div>
     <button type="button" class="q-btn q-prev" aria-label="Last season"><span aria-hidden="true">←</span><span class="q-btn-t">Last season</span></button>
