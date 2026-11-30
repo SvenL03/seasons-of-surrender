@@ -20,41 +20,42 @@
   @page{size:Letter;margin:0}
   *{box-sizing:border-box}
   html,body{margin:0;background:#fff}
-  body{font-family:'Source Sans 3',sans-serif;color:var(--ink);font-size:10.6pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-family:'Source Sans 3',sans-serif;color:var(--ink);font-size:10.3pt;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .page{width:8.5in;height:11in;display:flex;flex-direction:column;overflow:hidden}
-  .label{font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:8.5pt}
-  header{background:var(--night);color:#fff;display:flex;gap:.38in;padding:.42in .55in .36in;align-items:center}
-  header img{width:1.55in;height:auto;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+  .label{font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:9pt}
+  header{background:var(--night);color:#fff;display:flex;gap:.38in;padding:.3in .55in .26in;align-items:center}
+  header img{width:1.2in;height:auto;box-shadow:0 6px 18px rgba(0,0,0,.45)}
   header .label{color:var(--mist);margin:0 0 6pt}
   header h1{font-family:'Antonio',sans-serif;font-weight:600;font-size:34pt;line-height:1;letter-spacing:.02em;text-transform:uppercase;margin:0}
   header .sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:14.5pt;line-height:1.2;color:var(--mist);margin:6pt 0 10pt}
   header .by{font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:10pt;margin:0}
-  header .tag{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:15pt;line-height:1.25;margin:12pt 0 0;color:#fff}
-  main{flex:1;display:grid;grid-template-columns:1fr 2.75in;gap:.34in;padding:.32in .55in .2in}
+  header .tag{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:15pt;line-height:1.25;margin:9pt 0 0;color:#fff}
+  main{flex:1;display:grid;grid-template-columns:1fr 2.75in;gap:.34in;padding:.28in .55in .16in}
   h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:15pt;line-height:1.15;color:var(--slate);margin:0 0 4pt}
   .col p{margin:0 0 7pt}
   .col ul{margin:0 0 9pt;padding-left:1.1em}
-  .col li{margin:0 0 2.5pt}
-  .sec{margin-bottom:10pt}
-  .sec .label{color:var(--steel-dk);margin:0 0 3pt}
+  .col li{margin:0 0 1.5pt}
+  .sec{margin-bottom:8pt}
+  .sec .label{color:var(--slate);margin:0 0 3pt}
   blockquote{margin:2pt 0 0;padding:7pt 0 0 12pt;border-left:2px solid var(--steel)}
   blockquote p{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:13pt;line-height:1.3;margin:0 0 3pt;color:var(--slate)}
   blockquote cite{font-style:normal;font-size:8.8pt;color:var(--muted)}
   .offer{background:var(--slate);color:#fff;padding:14pt 15pt 13pt}
   .offer .label{color:var(--mist);margin:0 0 6pt}
   .offer .price{font-family:'Antonio',sans-serif;font-weight:600;font-size:30pt;line-height:1;margin:0}
-  .offer .price small{font-family:'Source Sans 3',sans-serif;font-weight:400;font-size:10.5pt;letter-spacing:0;color:var(--mist)}
+  .offer .price small{display:block;margin-top:4pt;font-family:'Source Sans 3',sans-serif;font-weight:400;font-size:10.5pt;letter-spacing:0;color:var(--mist)}
   .offer p{margin:7pt 0 0}
   .offer .deadline{font-weight:600;color:#fff;border-top:1px solid rgba(255,255,255,.25);padding-top:7pt;margin-top:9pt}
-  .offer ol{margin:6pt 0 0;padding-left:1.15em}
+  .offer ol{margin:6pt 0 0;padding-left:1.15em;font-size:9.8pt}
   .offer li{margin:0 0 3pt;color:#D5E2E9}
-  .order{margin-top:10pt;padding:11pt 13pt;border:1.5px solid var(--slate)}
+  .order{margin-top:9pt;padding:9pt 13pt;border:1.5px solid var(--slate)}
   .order .label{color:var(--steel-dk);margin:0 0 4pt}
   .order p{margin:0 0 3pt}
   .order .url{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13pt;letter-spacing:.04em;color:var(--slate)}
-  .facts{margin-top:10pt;font-size:9.2pt;color:var(--muted)}
+  .facts{margin-top:10pt;font-size:9.6pt;color:var(--ink)}
   .facts p{margin:0 0 2pt}
-  footer{background:var(--paper);color:var(--muted);font-size:8.6pt;padding:9pt .55in;display:flex;justify-content:space-between;gap:.3in}
+  footer{background:var(--paper);color:var(--ink);font-size:9pt;padding:10pt .55in .32in;display:flex;justify-content:space-between;align-items:flex-end;gap:.3in}
+  footer .pub{white-space:nowrap}
   footer b{color:var(--slate);font-weight:600}
 </style>
 </head>
@@ -113,22 +114,21 @@
     <aside>
       <div class="offer">
         <p class="label">Ordering 10 or more copies</p>
-        <p class="price">$10 <small>a copy, plus shipping at cost</small></p>
-        <p>The paperback is $14.99 on Amazon.</p>
-        <p class="deadline">For Christmas, order by Monday, December 7.</p>
+        <p class="price">$10 <small>a copy, U.S. shipping included (Amazon price $14.99)</small></p>
+        <p class="deadline">For Christmas: email your order by Fri, Dec 4. Orders approved by Mon, Dec 7 should arrive before Christmas.</p>
         <ol>
           <li>Email your order: name, church or organization, number of copies, how you'll use them, date needed and shipping address.</li>
-          <li>We send a quote and invoice, with the shipping cost, before anything is printed.</li>
-          <li>The books are printed and shipped straight to you, usually within one to two weeks.</li>
+          <li>Quellsicht, Mark and Paula&rsquo;s publisher, sends a quote and invoice. Pay by check or card within 30 days.</li>
+          <li>Once you approve the quote, the books are printed and shipped straight to you, usually within one to two weeks.</li>
         </ol>
       </div>
       <div class="order">
         <p class="label">To order</p>
         <p class="url">seasonsofsurrender.org/order</p>
-        <p>or email sven@svenhq.com</p>
+        <p>or email sven@svenhq.com<br>(Sven Loeffler, Quellsicht)</p>
       </div>
       <div class="facts">
-        <p><b>Paperback</b> · 6 × 9 in · 356 pages</p>
+        <p><b>Paperback</b> $14.99 · 6 × 9 in · 356 pages</p>
         <p>ISBN 979-8-9973749-1-4</p>
         <p><b>Kindle</b> $5.50 · Audiobook coming soon</p>
         <p>Covers, photos and bios for bulletins: seasonsofsurrender.org/media-kit</p>
@@ -138,7 +138,7 @@
 
   <footer>
     <span><b>About the authors.</b> For fifty years, Mark and Paula Batory have served the Lord together through missionary work, church planting, leadership, mentoring and missionary care.</span>
-    <span>Published by Quellsicht</span>
+    <span class="pub">Published by Quellsicht</span>
   </footer>
 </div>
 </body>
