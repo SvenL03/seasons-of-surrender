@@ -738,38 +738,9 @@
   </section>
 
   <!-- ═════════════ SIGNUP (shared) ═════════════ -->
-  <!-- Write to us (private note to Mark and Paula via /api/note) and Stay in touch (signup), side by side -->
+  <!-- Write to Us is hidden until the notes script is connected (NOTES_WEBHOOK_URL in Vercel). To bring it back, revert this branch's commit. -->
   <section class="signup contact">
-    <div class="wrap contact-grid">
-      <div class="box" id="write">
-        <p class="label kicker">Write to Us</p>
-        <h2>We would love to hear from you.</h2>
-        <p class="sub">If the book meant something to you, or you have a question, write to Mark and me here. Your note comes straight to us.</p>
-        <div id="note-container">
-          <form id="note-form" novalidate>
-            <div class="field">
-              <label for="noteName">Your Name</label>
-              <input type="text" id="noteName" name="name" placeholder="Your name" required autocomplete="name">
-            </div>
-            <div class="field">
-              <label for="noteEmail">Your Email</label>
-              <input type="email" id="noteEmail" name="email" placeholder="you@example.com" required autocomplete="email">
-            </div>
-            <div class="field">
-              <label for="noteMessage">Your Note</label>
-              <textarea id="noteMessage" name="message" rows="3" placeholder="Write your note here" required></textarea>
-            </div>
-            <p class="err" id="note-error" role="alert"></p>
-            <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" id="noteGotcha" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-            <button class="btn" type="submit">Send Your Note</button>
-          </form>
-          <p class="fine">We read every note. Your email is used only to write you back.</p>
-        </div>
-        <div id="note-thanks" role="status" class="thanks-box">
-          <h3>Thank you.</h3>
-          <p>Your note is on its way to Mark and Paula.</p>
-        </div>
-      </div>
+    <div class="wrap">
       <div class="box" id="signup">
         <p class="label kicker">Stay in Touch</p>
         <h2>Hear from Mark and Paula.</h2>
@@ -844,7 +815,6 @@
         <ul>
           <li><a href="/resources">Resources</a></li>
           <li><a href="/review">Leave a Review</a></li>
-          <li><a href="/#write">Write to Mark &amp; Paula</a></li>
           <li><a href="/#signup">Stay in Touch</a></li>
         </ul>
       </div>
