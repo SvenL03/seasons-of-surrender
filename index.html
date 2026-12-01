@@ -89,7 +89,7 @@
   nav.top .btn{min-height:44px;padding:0 24px;font-size:16px}
   .hero-body{display:flex;flex-wrap:wrap;gap:56px 72px;align-items:flex-start;justify-content:space-between;padding:36px 0 88px}
   .hero-copy{padding-top:24px}
-  .hero-copy{flex:1 1 500px;min-width:0;display:flex;flex-direction:column;gap:24px}
+  .hero-copy{flex:1 1 500px;min-width:0;display:flex;flex-direction:column;gap:20px}
   .eyebrow{display:flex;align-items:center;gap:16px;color:var(--mist);font-family:var(--label);font-weight:500;font-size:17px;letter-spacing:.32em;text-transform:uppercase}
   .eyebrow .nb{white-space:nowrap}
   .eyebrow::before{content:"";width:48px;height:1px;background:var(--steel)}
@@ -105,6 +105,10 @@
   .bulk-link{font-family:var(--text);font-size:16px;color:inherit;opacity:.85;border-bottom:1px solid currentColor;padding-bottom:1px}
   .bulk-link:hover,.bulk-link:focus-visible{opacity:1}
   .cta-row{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:8px}
+  .hero-quote{margin:0;max-width:600px;padding:2px 0 2px 20px;border-left:2px solid var(--steel)}
+  .hero-quote blockquote{margin:0 0 8px;font-family:var(--serif);font-style:italic;font-weight:500;font-size:21px;line-height:1.4;color:#E3ECF1}
+  .hero-quote figcaption{font-family:var(--text);font-size:15px;color:var(--mist);line-height:1.5}
+  .hero-quote figcaption b{font-family:var(--label);font-weight:600;letter-spacing:.12em;text-transform:uppercase}
   .launch{font-family:var(--serif);font-style:italic;font-weight:500;font-size:24px;color:var(--mist)}
   .hero-copy .sub{margin:0;font-family:var(--serif);font-style:italic;font-weight:500;font-size:24px;line-height:1.3;color:var(--mist)}
 
@@ -345,10 +349,12 @@
     nav.top .btn{padding:0 14px;font-size:13px}
     .brand{font-size:28px}
     .hero::before{display:none}
-    .hero-body{padding:48px 0 72px}
+    .hero-body{padding:24px 0 64px}
     .hero-copy{gap:22px}
     .titleline h1{display:block;font-family:var(--display);font-style:normal;font-weight:400;font-size:54px;line-height:1.02}
-    .hero-copy .lede{font-size:18px}
+    .hero-copy .lede{font-size:18px;line-height:1.55}
+    .eyebrow{font-size:14px;letter-spacing:.2em;gap:12px}
+    .eyebrow::before{width:28px}
     .headline{font-size:38px;line-height:1.1}
     .titleline h1{font-family:var(--serif);font-style:italic;font-weight:600;font-size:32px;line-height:1.15}
     .hero-copy .sub{font-size:20px}
@@ -361,7 +367,7 @@
     footer .brand{font-size:28px}
   }
   @media (max-width:760px){
-    .hero-body{display:grid;grid-template-columns:1fr 130px;column-gap:16px;row-gap:16px;align-items:center}
+    .hero-body{display:grid;grid-template-columns:1fr 130px;column-gap:16px;row-gap:12px;align-items:center}
     .hero-copy{display:contents}
     .hero-copy > *{grid-column:1 / -1}
     .hero-copy > .what{grid-column:1;grid-row:3}
@@ -371,6 +377,8 @@
     .hero-copy > .eyebrow{grid-row:1}
     .hero-copy > .headline{grid-row:2}
     .hero-copy > .cta-row{grid-row:4}
+    .hero-copy > .hero-quote{grid-row:5;margin-top:4px;padding-left:16px}
+    .hero-quote blockquote{font-size:18px}
   }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -534,6 +542,11 @@
           <a class="amz-badge" href="https://www.amazon.com/dp/B0HSK3S2JS" target="_blank" rel="noopener"><img src="/assets/buy/available-at-amazon.png" width="635" height="103" alt="Available at Amazon: order Seasons of Surrender"></a>
           <!-- BULK: now opens /order; swap the button on /order for the IngramSpark order link (~Dec 4-5) (IngramSpark has no public logo kit; ask them before adding their logo) --><a class="bulk-link" href="/order">Ordering 10 or more? Get the bulk discount →</a>
         </div>
+        <!-- Foreword quote: the one proof in the first screen (approved text from David Bennett's foreword, already in the launch emails) -->
+        <figure class="hero-quote">
+          <blockquote>&ldquo;Real life! Real missionary life. &hellip; This is a book to be read, shared, discussed, and remembered.&rdquo;</blockquote>
+          <figcaption><b>David Bennett</b>, International Director, Silent Word Ministries, from the foreword</figcaption>
+        </figure>
       </div>
 
       <div class="book-col">
@@ -738,38 +751,9 @@
   </section>
 
   <!-- ═════════════ SIGNUP (shared) ═════════════ -->
-  <!-- Write to us (private note to Mark and Paula via /api/note) and Stay in touch (signup), side by side -->
+  <!-- Write to Us is hidden until the notes script is connected (NOTES_WEBHOOK_URL in Vercel). To bring it back, revert this branch's commit. -->
   <section class="signup contact">
-    <div class="wrap contact-grid">
-      <div class="box" id="write">
-        <p class="label kicker">Write to Us</p>
-        <h2>We would love to hear from you.</h2>
-        <p class="sub">If the book meant something to you, or you have a question, write to Mark and me here. Your note comes straight to us.</p>
-        <div id="note-container">
-          <form id="note-form" novalidate>
-            <div class="field">
-              <label for="noteName">Your Name</label>
-              <input type="text" id="noteName" name="name" placeholder="Your name" required autocomplete="name">
-            </div>
-            <div class="field">
-              <label for="noteEmail">Your Email</label>
-              <input type="email" id="noteEmail" name="email" placeholder="you@example.com" required autocomplete="email">
-            </div>
-            <div class="field">
-              <label for="noteMessage">Your Note</label>
-              <textarea id="noteMessage" name="message" rows="3" placeholder="Write your note here" required></textarea>
-            </div>
-            <p class="err" id="note-error" role="alert"></p>
-            <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" id="noteGotcha" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-            <button class="btn" type="submit">Send Your Note</button>
-          </form>
-          <p class="fine">We read every note. Your email is used only to write you back.</p>
-        </div>
-        <div id="note-thanks" role="status" class="thanks-box">
-          <h3>Thank you.</h3>
-          <p>Your note is on its way to Mark and Paula.</p>
-        </div>
-      </div>
+    <div class="wrap">
       <div class="box" id="signup">
         <p class="label kicker">Stay in Touch</p>
         <h2>Hear from Mark and Paula.</h2>
@@ -844,7 +828,6 @@
         <ul>
           <li><a href="/resources">Resources</a></li>
           <li><a href="/review">Leave a Review</a></li>
-          <li><a href="/#write">Write to Mark &amp; Paula</a></li>
           <li><a href="/#signup">Stay in Touch</a></li>
         </ul>
       </div>
