@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/bulk", "destination": "/order#bulk", "permanent": false }
+  ]
+}
