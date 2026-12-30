@@ -234,6 +234,17 @@
     .signup{padding:64px 0}
     .signup h2{font-size:40px}
   }
+  /* Phones: Order Now sits beside the title, so the three links share one row */
+  @media (max-width:499px){
+    nav.top{position:relative}
+    nav.top li:last-child{position:absolute;top:12px;right:0}
+  }
+  @media (max-width:389px){
+    nav.top ul{column-gap:12px;letter-spacing:.09em}
+    nav.top .brand{font-size:25px}
+    nav.top .btn{padding:0 11px}
+  }
+  @media (max-width:349px){nav.top .brand{font-size:21px}}
 </style>
 <script type="application/ld+json">
 {
@@ -280,6 +291,7 @@
       <ul>
         <li><a class="navlink" href="/authors">Meet the Authors</a></li>
         <li><a class="navlink" href="/resources">Resources</a></li>
+        <li><a class="navlink" href="/review">Review the Book</a></li>
         <li><a class="btn" href="https://www.amazon.com/dp/B0HSK3S2JS" target="_blank" rel="noopener">Order Now</a></li>
       </ul>
     </nav>
