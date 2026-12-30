@@ -202,13 +202,16 @@
   footer .foot-legal a{color:inherit;border-bottom:1px solid transparent} footer .foot-legal a:hover{color:var(--white);border-bottom-color:var(--steel)}
   .tcf-cover{display:block;width:180px;height:auto;margin-top:28px;box-shadow:0 20px 40px -16px rgba(0,0,0,.5)}
   @media (max-width:760px){.tcf-cover{width:140px;margin-top:18px}}
-  /* Phones: Order Now sits beside the title, so the three links share one row */
-  @media (max-width:499px){
-    nav.top{position:relative}
-    nav.top li:last-child{position:absolute;top:12px;right:0}
+  /* Phones: Order Now sits beside the title, the links go on the row below */
+  @media (max-width:489px){
+    nav.top{gap:2px 12px}
+    nav.top ul{display:contents}
+    nav.top li{order:2;font-family:var(--label);font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+    nav.top li:last-child{order:1}
+    nav.top .brand{font-size:28px}
   }
   @media (max-width:389px){
-    nav.top ul{column-gap:12px;letter-spacing:.09em}
+    nav.top li{letter-spacing:.09em}
     nav.top .brand{font-size:25px}
     nav.top .btn{padding:0 11px}
   }
